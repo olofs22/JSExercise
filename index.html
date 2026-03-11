@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card" id="card">
+  <div class="avatar" id="avatar">🙂</div>
+  <h2 id="todo">To-do</h2>
+  <p id="moodText">Mood, Happy</p>
+
+  <input type="text" id="todoInput" placeholder="What do you need to do?" />
+  <button id="addBtn">Add</button>
+  <select id="moodSelect">
+    <option value="happy">Happy</option>
+    <option value="focused">Focused</option>
+    <option value="tired">Tired</option>
+  </select>
+  <select id="filterSelect">
+    <option value="all">All</option>
+    <option value="active">Active</option>
+    <option value="done">Done</option>
+  </select>
+  <ul id="todoList"></ul>
+  <p id="stats"></p>
+
+  <button id="avatarBtn">Random avatar</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
